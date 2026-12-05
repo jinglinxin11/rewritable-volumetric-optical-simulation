@@ -11,8 +11,17 @@ The code accompanies Section 2.6 and the Supplementary Information section
 the [MIT licence](LICENSE).
 
 > **Scope.** This is an idealised independent-intensity-channel simulation. It
-> does not model wave-optical propagation, thermal behaviour, noise or crosstalk,
-> and it is not a hardware demonstration.
+> does not model wave-optical propagation, thermal behaviour or crosstalk.
+> CNN evaluation is noise-free; the separate random-MVM benchmark below models
+> shot and electronic read noise. This is not a hardware demonstration.
+
+## Selected Readout Scenario (2026-12-05)
+
+The three-bank random-MVM benchmark gives **12.21 equivalent bits** with
+shot and electronic read noise only: 1e8 nominal photoelectrons per bank
+before splitting, original integration time, 3 electrons RMS of electronic
+read noise per branch, and no independent additive technical noise.
+See the [readout scenario and reproduction command](docs/residual_material_cnn/SELECTED_READOUT.md).
 
 ## Latest Modular Experiment (2026-11-24)
 
